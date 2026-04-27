@@ -1,0 +1,10 @@
+D:\New folder\New folder\Calc 8\Calc 8\bin\Debug\Calc 8.exe.config
+D:\New folder\New folder\Calc 8\Calc 8\bin\Debug\Calc 8.exe
+D:\New folder\New folder\Calc 8\Calc 8\bin\Debug\Calc 8.pdb
+D:\New folder\New folder\Calc 8\Calc 8\obj\Debug\Calc 8.csproj.AssemblyReference.cache
+D:\New folder\New folder\Calc 8\Calc 8\obj\Debug\Calc_8.Properties.Resources.resources
+D:\New folder\New folder\Calc 8\Calc 8\obj\Debug\Calc 8.csproj.GenerateResource.cache
+D:\New folder\New folder\Calc 8\Calc 8\obj\Debug\Calc 8.csproj.CoreCompileInputs.cache
+D:\New folder\New folder\Calc 8\Calc 8\obj\Debug\Calc 8.exe
+D:\New folder\New folder\Calc 8\Calc 8\obj\Debug\Calc 8.pdb
+D:\New folder\New folder\Calc 8\Calc 8\obj\Debug\Calc 8.exe.config
